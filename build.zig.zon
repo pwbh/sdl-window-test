@@ -16,9 +16,13 @@
     // Once all dependencies are fetched, `zig build` no longer requires
     // internet connectivity.
     .dependencies = .{
+        // .sdl = .{
+        //     .url = "https://github.com/pwbh/SDL/archive/refs/heads/sdl3-fix-build.tar.gz",
+        //     .hash = "SDL-0.0.0-rR2QyCB5AAAMUtXVlY2GYo7LvnPzxw5fj8vDsrxvsp-B",
+        // },
+
         .SDL = .{
-            .url = "https://github.com/pwbh/SDL/archive/refs/heads/main.tar.gz",
-            .hash = "SDL-0.0.0-rR2QyFdqAACizEzl96ncXC0i99GpqdbhmvZbecMqSX2I",
+            .path = "../SDL",
         },
     },
     .paths = .{
